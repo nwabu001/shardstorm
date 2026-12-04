@@ -1,6 +1,7 @@
 # Shardstorm
 
-▶ **Play now:** https://shardstorm.nsol-studio.workers.dev
+▶ **Play on OpenGame (Game Jam #1 entry):** https://opengame.io/g/apdcstce9t  
+▶ **Mirror:** https://shardstorm.nsol-studio.workers.dev
 
 **Drop. Mine. Build. Outlast the Storm.** A 30-player craft battle royale that runs in the browser.
 
