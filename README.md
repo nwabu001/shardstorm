@@ -1,5 +1,7 @@
 # Shardstorm
 
+▶ **Play now:** https://shardstorm.nsol-studio.workers.dev
+
 **Drop. Mine. Build. Outlast the Storm.** A 30-player craft battle royale that runs in the browser.
 
 - A new procedurally generated island every match
@@ -17,7 +19,10 @@ It's a single file with no build step and no dependencies. You can either:
 - serve the folder: `python -m http.server 8000`, then visit http://localhost:8000
 
 ## Deploy
-This is a static site. On Vercel or Cloudflare Pages, import the repo with **no build command** and **output directory `/`**.
+The game is hosted on Cloudflare Workers as a static site at https://shardstorm.nsol-studio.workers.dev. To update it, run this from a folder that contains only `index.html`:
+```
+wrangler deploy --assets . --name shardstorm --compatibility-date 2026-11-01
+```
 
 ## Rules compliance (OpenGame Game Jam #1)
 Plays in a desktop browser. No sign-in, payments, crypto or ads. All art is drawn in code and all audio is synthesized with Web Audio. Saves use `localStorage`.
