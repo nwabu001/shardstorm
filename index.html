@@ -1071,7 +1071,8 @@ $('quitBtn').onclick=()=>{setPause(false);endPending=null;const place=aliveCount
 $('pVol').oninput=e=>{S.set.vol=+e.target.value;if(master)master.gain.value=S.set.vol;save()};
 $('sVol').oninput=e=>{S.set.vol=+e.target.value;if(master)master.gain.value=S.set.vol;save()};
 document.querySelectorAll('.tog').forEach(t=>t.onclick=()=>{S.set[t.dataset.s]=!S.set[t.dataset.s];save();refreshMenu();sfx('ui')});
-$('resetBtn').onclick=()=>{if(confirm('Reset all Shardstorm progress? This cannot be undone.')){S=defSave();save();refreshMenu();toast('Progress reset')}};
+function armConfirm(btn,label){if(btn._arm){clearTimeout(btn._arm);btn._arm=0;btn.textContent=btn._orig;return true}btn._orig=btn.textContent;btn.textContent=label;btn._arm=setTimeout(()=>{btn.textContent=btn._orig;btn._arm=0},4000);return false}
+$('resetBtn').onclick=e=>{if(armConfirm(e.currentTarget,'Click again to erase everything')){S=defSave();save();refreshMenu();toast('Progress reset')}};
 function toast(m){const t=$('toast');t.textContent=m;t.style.display='block';clearTimeout(t._t);t._t=setTimeout(()=>t.style.display='none',2200)}
 let avT=0;
 function drawAvatar(){if(!$('t-play').classList.contains('on'))return;avT+=.016;const c=$('avatarCv'),g=c.getContext('2d');g.clearRect(0,0,480,480);

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://opengame.io/schema/opengame.json",
+  "title": "Shardstorm",
+  "tagline": "auto",
+  "description": "Drop onto a new island every match, harvest materials, build walls instantly, drive rovers and outlast 29 rivals as the storm closes in.",
+  "genre": "auto",
+  "kind": "game",
+  "build": {
+    "output": "."
+  },
+  "controls": "auto",
+  "players": {
+    "mode": "single"
+  }
+}
